@@ -15,7 +15,7 @@ configured worker, conversions are refused rather than run in the current proces
 `allow_in_process()` only for input that is known to be trusted (tests, or bytes this process
 produced itself). Conversions, once a worker is configured but cannot start, also fail closed.
 
-The bridge is not built for `wasm32` or FreeBSD/aarch64. Those targets retain the public API and
+The bridge is not built for FreeBSD/aarch64. That target retains the public API and
 return a clear unsupported-build error. The `acadrust` 0.6.9 dependency comes unmodified from the
 [storytold/acadrust fork](https://github.com/storytold/acadrust/tree/468b9d8e317755209020d5d3f2f1c8a76210c47f)
 at commit `468b9d8e317755209020d5d3f2f1c8a76210c47f`, under MPL-2.0; its license and third-party notices are in `licenses/dwg/` at the workspace root.
